@@ -11,7 +11,7 @@ export const DATA = {
   location: "Mirpur-6, Dhaka, Bangladesh",
   locationLink: "https://www.google.com/maps/place/Mirpur+6,+Dhaka",
   description:
-    "Software Engineer with 1.5+ years of professional experience building scalable web applications, shipping faster through AI-assisted development with Claude, Codex, Cursor, OpenAI, and Conductor.",
+    "Software Engineer with 2+ years of professional experience building scalable web applications, shipping faster through AI-assisted development with Claude, Codex, Cursor, OpenAI, and Conductor.",
   summary:
     "Currently, I work as an Associate Software Engineer at [FIGLAB](#work), where I contribute to building and optimizing modern web solutions. Previously, I interned as a Software Engineering Intern at [Monstarlab](#work), worked as a Front-end Developer Intern at [6sense Technologies](#work), and served as a Junior Software Engineer at [W3 Engineers Ltd](#work), gaining valuable real-world development experience.\n\nI work across modern full-stack architectures (Next.js, Laravel, MERN) with an AI-assisted workflow, using Claude Code, Codex, Cursor, and Conductor to plan, build, review, and test features faster without cutting corners on quality. I also integrate LLMs, RAG pipelines, and AI agents into [products people actually use](#projects), and contribute to open source, including [merged fixes in Valkey and the NestJS, Laravel, and Astro frameworks](#open-source).",
   avatarUrl: "/me.jpeg",
