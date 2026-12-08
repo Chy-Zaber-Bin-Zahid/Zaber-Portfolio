@@ -13,7 +13,7 @@ export const DATA = {
   description:
     "Software Engineer with 1.5+ years of professional experience building scalable web applications, shipping faster through AI-assisted development with Claude, Codex, Cursor, OpenAI, and Conductor.",
   summary:
-    "Currently, I work as an Associate Software Engineer at [FIGLAB](#work), where I contribute to building and optimizing modern web solutions. Previously, I interned as a Software Engineering Intern at [Monstarlab](#work), worked as a Front-end Developer Intern at [6sense Technologies](#work), and served as a Junior Software Engineer at [W3 Engineers Ltd](#work), gaining valuable real-world development experience.\n\nI work across modern full-stack architectures (Next.js, Laravel, MERN) with an AI-assisted workflow, using Claude Code, Codex, Cursor, and Conductor to plan, build, review, and test features faster without cutting corners on quality. I also integrate LLMs, RAG pipelines, and AI agents into [products people actually use](#projects), and contribute to open source, including [merged fixes in the NestJS, Laravel, and Astro frameworks](#open-source).",
+    "Currently, I work as an Associate Software Engineer at [FIGLAB](#work), where I contribute to building and optimizing modern web solutions. Previously, I interned as a Software Engineering Intern at [Monstarlab](#work), worked as a Front-end Developer Intern at [6sense Technologies](#work), and served as a Junior Software Engineer at [W3 Engineers Ltd](#work), gaining valuable real-world development experience.\n\nI work across modern full-stack architectures (Next.js, Laravel, MERN) with an AI-assisted workflow, using Claude Code, Codex, Cursor, and Conductor to plan, build, review, and test features faster without cutting corners on quality. I also integrate LLMs, RAG pipelines, and AI agents into [products people actually use](#projects), and contribute to open source, including [merged fixes in Valkey and the NestJS, Laravel, and Astro frameworks](#open-source).",
   avatarUrl: "/me.jpeg",
   skills: [
     { name: "Claude Code", icon: "SiClaude", color: "#D97757" },
@@ -452,6 +452,24 @@ export const DATA = {
    * `status` drives the badge: "merged" | "open" | "closed".
    */
   openSource: [
+    {
+      project: "Valkey",
+      repo: "valkey-io/valkey",
+      repoUrl: "https://github.com/valkey-io/valkey",
+      stars: 28100,
+      prNumber: 4792,
+      prUrl: "https://github.com/valkey-io/valkey/pull/4792",
+      title: "Fix protocol error log truncating the query buffer at null bytes",
+      branch: "unstable",
+      status: "merged",
+      date: "December 8, 2026",
+      mergedBy: "Madelyn Olson",
+      additions: 39,
+      deletions: 19,
+      description:
+        "Fixed protocol error logs cutting off the query buffer sample at the first null byte. The sample was built with `%s` formatting, which stops at `\\0`, so binary data such as a corrupted replication stream from a primary lost everything after it in the WARNING log. It now uses `sdscatrepr()`, which respects the buffer length and escapes binary bytes, the same approach the query buffer limit log already takes. Added a regression test that fails without the fix.",
+      technologies: ["C", "Valkey", "Tcl"],
+    },
     {
       project: "NestJS",
       repo: "nestjs/nest",
